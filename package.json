@@ -1,0 +1,27 @@
+{
+  "name": "moshify",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trang-nguyen-13/Moshify.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/trang-nguyen-13/Moshify/issues"
+  },
+  "homepage": "https://github.com/trang-nguyen-13/Moshify#readme",
+  "browserslist": [
+    "defaults"
+  ],
+  "devDependencies": {
+    "parcel": "^2.16.1"
+  }
+}
